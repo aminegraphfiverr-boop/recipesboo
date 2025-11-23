@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Recipe App from Google Sheets",
+  "description": "A dynamic recipe application that sources its categories and recipe details directly from a public Google Sheet, featuring a clean, responsive interface with search and dark mode functionality.",
+  "requestFramePermissions": []
+}
